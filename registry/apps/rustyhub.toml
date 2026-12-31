@@ -5,8 +5,9 @@ icon = "https://raw.githubusercontent.com/lKuroiKage/RustyHub/HEAD/images/icon.p
 binaries = ["rustyhub"]
 gui = true
 keywords = ["mods", "tray", "dashboard", "customization", "app launcher", "windows 11"]
+good_to_know = ["updates-itself"]
 
 [install.windows]
-type = "zip"
-asset_pattern = "RustyHub-*-x86_64-pc-windows-msvc.zip"
+type = "exe"
+asset_pattern = "RustyHub-Setup.exe"
 arches = ["x86_64"]
